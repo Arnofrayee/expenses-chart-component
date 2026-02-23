@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+* {
+	margin: 0;
+	padding: 0;
+	font-family: "DM Sans";
+}
+body {
+	height: 100vh;
+	background-color: #f9ece2;
+}
+main {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 50px;
+}
+.add {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 50px;
+	padding: 50px;
+}
+h1 {
+	font-weight: 700;
+	font-size: 48px;
+	color: #382314;
+}
+form {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 20px;
+}
+input {
+	width: 75%;
+	color: #92857a;
+	padding: 12px;
+	border: none;
+	border-radius: 12px;
+	font-weight: 700;
+	font-size: 32px;
+}
+.btncreate {
+	background-color: #ec755d;
+	padding: 12px;
+	border-radius: 12px;
+	font-weight: 700;
+	font-size: 18px;
+	border: none;
+	color: white;
+	width: 25%;
+}
+.btncreate:active {
+	transform: translateY(2px);
+}
+.btncreate:hover {
+	cursor: pointer;
+}
+h2 {
+	font-weight: 700;
+	font-size: 32px;
+	color: #92857a;
+}
+.show {
+	width: 50%;
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+	align-items: center;
+}
+.div1 {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: white;
+	border: solid 2px #ec755d;
+	color: #ec755d;
+	border-radius: 8px;
+	padding: 24px 32px;
+	width: 80%;
+	font-weight: 700;
+	font-size: 24px;
+}
+.delbtn {
+	border: 2px solid #ec755d;
+	color: #ec755d;
+	font-weight: 400;
+	font-size: 20px;
+	padding: 5px;
+	background: transparent;
+	height: 50%;
+}
+.delbtn:active {
+	transform: translateY(2px);
+}
+.delbtn:hover {
+	cursor: pointer;
+}
